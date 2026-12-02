@@ -1,5 +1,7 @@
 # Football Trajectory: can you project a teenager's career?
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code. Tests, run in CI, decide when it is done.
+
 [![tests](https://github.com/aleks-drozy/football-trajectory/actions/workflows/tests.yml/badge.svg)](https://github.com/aleks-drozy/football-trajectory/actions/workflows/tests.yml)
 
 **▶ Live explorer: [aleks-drozy.github.io/football-trajectory](https://aleks-drozy.github.io/football-trajectory/)**: 16 young players, projection fans, and seven legend arcs to compare against.
